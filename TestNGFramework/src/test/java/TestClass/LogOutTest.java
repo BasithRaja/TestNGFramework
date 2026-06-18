@@ -26,7 +26,6 @@ public class LogOutTest extends BaseClass {
 	    
 	   
 	    driver.findElement(LoginPage.hamburgerMenu()).click();
-	    driver.findElement(LoginPage.hamburgerMenu()).click();
 	    driver.findElement(LogOutPage.LogOutBtn()).click();
 	    
 	    
