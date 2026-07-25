@@ -32,22 +32,22 @@
       <![CDATA[Test Case Successful]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-06-19T01:39:08 IST" name="Suite" finished-at="2026-06-19T01:40:47 IST" duration-ms="98639">
+  <suite started-at="2026-07-25T21:46:39 IST" name="Suite" finished-at="2026-07-25T21:48:13 IST" duration-ms="93610">
     <groups>
       <group name="sanity">
-        <method signature="BookedAppointmentTest.bookedApptValidation()[pri:0, instance:TestClass.BookedAppointmentTest@73a1e9a9]" name="bookedApptValidation" class="TestClass.BookedAppointmentTest"/>
-        <method signature="CreateNewAppointmentTest.createNewAppointment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.CreateNewAppointmentTest@14cd1699]" name="createNewAppointment" class="TestClass.CreateNewAppointmentTest"/>
-        <method signature="LogOutTest.logOutButton()[pri:0, instance:TestClass.LogOutTest@77888435]" name="logOutButton" class="TestClass.LogOutTest"/>
-        <method signature="LoginTest.executeLogin()[pri:0, instance:TestClass.LoginTest@3349e9bb]" name="executeLogin" class="TestClass.LoginTest"/>
+        <method signature="BookedAppointmentTest.bookedApptValidation()[pri:0, instance:TestClass.BookedAppointmentTest@3e694b3f]" name="bookedApptValidation" class="TestClass.BookedAppointmentTest"/>
+        <method signature="CreateNewAppointmentTest.createNewAppointment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.CreateNewAppointmentTest@59474f18]" name="createNewAppointment" class="TestClass.CreateNewAppointmentTest"/>
+        <method signature="LogOutTest.logOutButton()[pri:0, instance:TestClass.LogOutTest@65fb9ffc]" name="logOutButton" class="TestClass.LogOutTest"/>
+        <method signature="LoginTest.executeLogin()[pri:0, instance:TestClass.LoginTest@35d019a3]" name="executeLogin" class="TestClass.LoginTest"/>
       </group> <!-- sanity -->
     </groups>
-    <test started-at="2026-06-19T01:39:08 IST" name="Test" finished-at="2026-06-19T01:40:47 IST" duration-ms="98639">
+    <test started-at="2026-07-25T21:46:39 IST" name="Test" finished-at="2026-07-25T21:48:13 IST" duration-ms="93610">
       <class name="TestClass.BookedAppointmentTest">
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.BookedAppointmentTest@73a1e9a9]" started-at="2026-06-19T01:40:19 IST" name="launchBrowser" finished-at="2026-06-19T01:40:30 IST" duration-ms="10116" status="PASS">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.BookedAppointmentTest@3e694b3f]" started-at="2026-07-25T21:47:55 IST" name="launchBrowser" finished-at="2026-07-25T21:48:01 IST" duration-ms="6216" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="bookedApptValidation()[pri:0, instance:TestClass.BookedAppointmentTest@73a1e9a9]" started-at="2026-06-19T01:40:30 IST" name="bookedApptValidation" finished-at="2026-06-19T01:40:44 IST" duration-ms="14153" status="PASS">
+        <test-method signature="bookedApptValidation()[pri:0, instance:TestClass.BookedAppointmentTest@3e694b3f]" started-at="2026-07-25T21:48:01 IST" name="bookedApptValidation" finished-at="2026-07-25T21:48:12 IST" duration-ms="10803" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Opening Browser for Test execution]]>
@@ -57,17 +57,17 @@
             </line>
           </reporter-output>
         </test-method> <!-- bookedApptValidation -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.BookedAppointmentTest@73a1e9a9]" started-at="2026-06-19T01:40:44 IST" name="closeBrowser" finished-at="2026-06-19T01:40:47 IST" duration-ms="2828" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.BookedAppointmentTest@3e694b3f]" started-at="2026-07-25T21:48:12 IST" name="closeBrowser" finished-at="2026-07-25T21:48:13 IST" duration-ms="689" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
       </class> <!-- TestClass.BookedAppointmentTest -->
       <class name="TestClass.CreateNewAppointmentTest">
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@14cd1699]" started-at="2026-06-19T01:39:36 IST" name="launchBrowser" finished-at="2026-06-19T01:39:43 IST" duration-ms="7505" status="PASS">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@59474f18]" started-at="2026-07-25T21:47:14 IST" name="launchBrowser" finished-at="2026-07-25T21:47:21 IST" duration-ms="7162" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="createNewAppointment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.CreateNewAppointmentTest@14cd1699]" started-at="2026-06-19T01:39:43 IST" name="createNewAppointment" data-provider="bookAppointment" finished-at="2026-06-19T01:39:51 IST" duration-ms="7721" status="PASS">
+        <test-method signature="createNewAppointment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.CreateNewAppointmentTest@59474f18]" started-at="2026-07-25T21:47:21 IST" name="createNewAppointment" data-provider="bookAppointment" finished-at="2026-07-25T21:47:27 IST" duration-ms="6158" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -89,15 +89,15 @@
             </line>
           </reporter-output>
         </test-method> <!-- createNewAppointment -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@14cd1699]" started-at="2026-06-19T01:39:51 IST" name="closeBrowser" finished-at="2026-06-19T01:39:52 IST" duration-ms="815" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@59474f18]" started-at="2026-07-25T21:47:27 IST" name="closeBrowser" finished-at="2026-07-25T21:47:28 IST" duration-ms="734" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@14cd1699]" started-at="2026-06-19T01:39:52 IST" name="launchBrowser" finished-at="2026-06-19T01:39:59 IST" duration-ms="6849" status="PASS">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@59474f18]" started-at="2026-07-25T21:47:28 IST" name="launchBrowser" finished-at="2026-07-25T21:47:34 IST" duration-ms="6651" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="createNewAppointment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.CreateNewAppointmentTest@14cd1699]" started-at="2026-06-19T01:39:59 IST" name="createNewAppointment" data-provider="bookAppointment" finished-at="2026-06-19T01:40:06 IST" duration-ms="7132" status="PASS">
+        <test-method signature="createNewAppointment(java.lang.String,java.lang.String)[pri:0, instance:TestClass.CreateNewAppointmentTest@59474f18]" started-at="2026-07-25T21:47:34 IST" name="createNewAppointment" data-provider="bookAppointment" finished-at="2026-07-25T21:47:41 IST" duration-ms="6524" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -119,17 +119,17 @@
             </line>
           </reporter-output>
         </test-method> <!-- createNewAppointment -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@14cd1699]" started-at="2026-06-19T01:40:06 IST" name="closeBrowser" finished-at="2026-06-19T01:40:07 IST" duration-ms="872" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.CreateNewAppointmentTest@59474f18]" started-at="2026-07-25T21:47:41 IST" name="closeBrowser" finished-at="2026-07-25T21:47:42 IST" duration-ms="1075" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
       </class> <!-- TestClass.CreateNewAppointmentTest -->
       <class name="TestClass.LoginTest">
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LoginTest@3349e9bb]" started-at="2026-06-19T01:39:08 IST" name="launchBrowser" finished-at="2026-06-19T01:39:23 IST" duration-ms="14991" status="PASS">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LoginTest@35d019a3]" started-at="2026-07-25T21:46:39 IST" name="launchBrowser" finished-at="2026-07-25T21:47:06 IST" duration-ms="26389" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="executeLogin()[pri:0, instance:TestClass.LoginTest@3349e9bb]" started-at="2026-06-19T01:39:23 IST" name="executeLogin" finished-at="2026-06-19T01:39:34 IST" duration-ms="11091" status="PASS">
+        <test-method signature="executeLogin()[pri:0, instance:TestClass.LoginTest@35d019a3]" started-at="2026-07-25T21:47:06 IST" name="executeLogin" finished-at="2026-07-25T21:47:12 IST" duration-ms="6288" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Opening Browser for Test execution]]>
@@ -139,17 +139,17 @@
             </line>
           </reporter-output>
         </test-method> <!-- executeLogin -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LoginTest@3349e9bb]" started-at="2026-06-19T01:39:34 IST" name="closeBrowser" finished-at="2026-06-19T01:39:36 IST" duration-ms="1621" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LoginTest@35d019a3]" started-at="2026-07-25T21:47:12 IST" name="closeBrowser" finished-at="2026-07-25T21:47:13 IST" duration-ms="1387" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
       </class> <!-- TestClass.LoginTest -->
       <class name="TestClass.LogOutTest">
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LogOutTest@77888435]" started-at="2026-06-19T01:40:07 IST" name="launchBrowser" finished-at="2026-06-19T01:40:14 IST" duration-ms="6693" status="PASS">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestClass.LogOutTest@65fb9ffc]" started-at="2026-07-25T21:47:42 IST" name="launchBrowser" finished-at="2026-07-25T21:47:48 IST" duration-ms="6465" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchBrowser -->
-        <test-method signature="logOutButton()[pri:0, instance:TestClass.LogOutTest@77888435]" started-at="2026-06-19T01:40:14 IST" name="logOutButton" finished-at="2026-06-19T01:40:19 IST" duration-ms="5072" status="PASS">
+        <test-method signature="logOutButton()[pri:0, instance:TestClass.LogOutTest@65fb9ffc]" started-at="2026-07-25T21:47:48 IST" name="logOutButton" finished-at="2026-07-25T21:47:54 IST" duration-ms="5944" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Opening Browser for Test execution]]>
@@ -159,7 +159,7 @@
             </line>
           </reporter-output>
         </test-method> <!-- logOutButton -->
-        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LogOutTest@77888435]" started-at="2026-06-19T01:40:19 IST" name="closeBrowser" finished-at="2026-06-19T01:40:19 IST" duration-ms="845" status="PASS">
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClass.LogOutTest@65fb9ffc]" started-at="2026-07-25T21:47:54 IST" name="closeBrowser" finished-at="2026-07-25T21:47:55 IST" duration-ms="770" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
